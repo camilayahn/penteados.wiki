@@ -9,5 +9,5 @@ Google Plus: [https://plus.google.com/collection/0c4GfB](https://plus.google.com
 About.me: [https://about.me/camilayahsmin3](https://about.me/camilayahsmin3)<br/>
 Youtube: [https://www.youtube.com/watch?v=LkdcwfJUci0](https://www.youtube.com/watch?v=LkdcwfJUci0)<br/>
 Vimeo: [https://vimeo.com/218069274](https://vimeo.com/218069274)https://vimeo.com/218069274<br/>
-Tumbr: [LINK](URL)<br/>
-Flickr: [LINK](URL)
+Tumblr: [https://www.tumblr.com/blog/camilayahn3](https://www.tumblr.com/blog/camilayahn3)<br/>
+Flickr: [https://www.flickr.com/photos/150773713@N04/33899945314/in/dateposted-public/](https://www.flickr.com/photos/150773713@N04/33899945314/in/dateposted-public/)
